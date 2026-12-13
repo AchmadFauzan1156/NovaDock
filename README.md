@@ -5,9 +5,9 @@ A fast, native dock and living notch for Windows 10 and 11. Free to use.
 
 NovaDock adds three things to your desktop:
 
-- **Nova Dock** — a clean dock for your pinned and running apps: live grouping, drag to pin and reorder, per-app menus, auto-hide, any screen edge, any monitor. It can replace the taskbar (optional, always reversible).
-- **Nova Notch** — a small pill at the top of the screen: clock, now playing with artwork and controls, volume / network / battery pop-ups, focus timer, water reminder, file shelf and to-do count.
-- **Nova Control Center** — every setting in one window, applied instantly.
+- **Nova Dock** - a clean dock for your pinned and running apps: live grouping, drag to pin and reorder, per-app menus, auto-hide, any screen edge, any monitor. It can replace the taskbar (optional, always reversible).
+- **Nova Notch** - a small pill at the top of the screen: clock, now playing with artwork and controls, volume / network / battery pop-ups, focus timer, water reminder, file shelf and to-do count.
+- **Nova Control Center** - every setting in one window, applied instantly.
 
 Built in Rust on Win32 + Direct2D. No .NET, no web runtime, no telemetry.
 
@@ -21,8 +21,8 @@ Built in Rust on Win32 + Direct2D. No .NET, no web runtime, no telemetry.
 
 Get the latest build from **[Releases](https://github.com/AchmadFauzan1156/NovaDock/releases)**:
 
-- `NovaDock-<version>-portable.zip` — unzip anywhere and run `novadock.exe`. Settings stay next to the exe.
-- `SHA256SUMS.txt` — checksums to verify the download.
+- `NovaDock-<version>-portable.zip` - unzip anywhere and run `novadock.exe`. Settings stay next to the exe.
+- `SHA256SUMS.txt` - checksums to verify the download.
 
 Windows SmartScreen may warn that the app is unrecognized, because builds are not code-signed yet. Choose **More info → Run anyway** if you trust the download (compare the SHA-256 checksum first).
 
@@ -32,7 +32,7 @@ Windows 10 22H2 or Windows 11, 64-bit.
 
 ## Feedback
 
-Found a bug or want a feature? Open an **[issue](https://github.com/AchmadFauzan1156/NovaDock/issues)**. If NovaDock crashed, it saved a report in `%APPDATA%\NovaDock\logs` (or `data\logs` for the portable build); you can attach it — nothing is sent automatically.
+Found a bug or want a feature? Open an **[issue](https://github.com/AchmadFauzan1156/NovaDock/issues)**. If NovaDock crashed, it saved a report in `%APPDATA%\NovaDock\logs` (or `data\logs` for the portable build); you can attach it - nothing is sent automatically.
 
 ## Privacy
 
@@ -48,9 +48,9 @@ Freeware, closed source. See [LICENSE.md](LICENSE.md).
 
 NovaDock adalah dock dan notch native untuk Windows 10/11 yang ringan dan gratis.
 
-- **Nova Dock** — dock untuk aplikasi yang disematkan dan yang sedang berjalan; bisa menggantikan taskbar (opsional, selalu bisa dikembalikan).
-- **Nova Notch** — pill di atas layar: jam, lagu yang diputar + kontrol, HUD volume/jaringan/baterai, timer fokus, pengingat minum, rak file.
-- **Nova Control Center** — semua pengaturan di satu jendela, langsung diterapkan.
+- **Nova Dock** - dock untuk aplikasi yang disematkan dan yang sedang berjalan; bisa menggantikan taskbar (opsional, selalu bisa dikembalikan).
+- **Nova Notch** - pill di atas layar: jam, lagu yang diputar + kontrol, HUD volume/jaringan/baterai, timer fokus, pengingat minum, rak file.
+- **Nova Control Center** - semua pengaturan di satu jendela, langsung diterapkan.
 
 **Unduh** dari halaman [Releases](https://github.com/AchmadFauzan1156/NovaDock/releases), ekstrak zip, jalankan `novadock.exe`. Jika SmartScreen memperingatkan, pilih **More info → Run anyway** setelah mencocokkan checksum SHA-256.
 

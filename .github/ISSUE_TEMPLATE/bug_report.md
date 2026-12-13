@@ -16,4 +16,4 @@ labels: bug
 1.
 2.
 
-**Logs** — attach `novadock.log` (and a `crash-*.dmp` if there is one) from `%APPDATA%\NovaDock\logs`.
+**Logs** - attach `novadock.log` (and a `crash-*.dmp` if there is one) from `%APPDATA%\NovaDock\logs`.
