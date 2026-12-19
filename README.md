@@ -6,15 +6,15 @@ A fast, native dock and living notch for Windows 10 and 11. Free to use.
 NovaDock adds three things to your desktop:
 
 - **Nova Dock** - a clean dock for your pinned and running apps: live grouping, drag to pin and reorder, per-app menus, auto-hide, any screen edge, any monitor. It can replace the taskbar (optional, always reversible).
-- **Nova Notch** - a small pill at the top of the screen: clock, now playing with artwork and controls, volume / network / battery pop-ups, focus timer, water reminder, file shelf and to-do count.
+- **Nova Notch** - a small pill at the top of the screen: clock, now playing with artwork and controls, tasks you add and tick off in place, one-click focus / stopwatch / water reminder / screenshot / lock, prayer times, volume / network / battery pop-ups and a file shelf. Optional: synced lyrics and weather.
 - **Nova Control Center** - every setting in one window, applied instantly.
 
 Built in Rust on Win32 + Direct2D. No .NET, no web runtime, no telemetry.
 
-| Measured on a Windows 11 desktop (v0.2) | |
+| Measured on a Windows 11 desktop (v0.3) | |
 |---|---|
-| Memory, Dock + Notch idle | ~29 MB |
-| CPU when idle | 0 ms in 62 s |
+| Memory, Dock + Notch idle | ~31–33 MB |
+| CPU when idle | 0 ms in 62 s, no redraws |
 | Download | < 1 MB |
 
 ## Download
