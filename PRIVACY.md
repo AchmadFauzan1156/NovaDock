@@ -9,7 +9,7 @@ NovaDock runs entirely on your PC.
 |---|---|---|
 | Song lyrics | lrclib.net | title, artist and length of the song that is playing |
 | Weather | open-meteo.com | the city you typed, or your location rounded to about 1 km (every 30 minutes) |
-| Update check | api.github.com | a request for the latest NovaDock release (once a day at most) |
+| Update check | api.github.com | a request for the latest NovaDock release (once a week at most, or when you press the button) |
 
 - **Location** for weather is asked from Windows only when you press *Deteksi* or turn on detection, and only if Windows location is allowed for apps. NovaDock rounds it to two decimals (about 1 km) before saving or sending it. Windows' own location service is covered by Microsoft's privacy statement.
 - **Prayer times** are calculated on your PC from the city you choose; nothing is sent.
