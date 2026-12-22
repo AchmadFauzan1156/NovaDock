@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.3.1-beta - 2026-12-22
+A fuller notch, a smarter dock, and the same light footprint.
+
+- **Lyrics**: a lyrics view in the open notch that follows the song. Click a line to jump there, scroll to browse, and shift the timing per song if a lyric runs early or late.
+- **Tasks with reminders**: end a task with a time ("Meeting 14:30") and the notch reminds you.
+- **Copy text from the screen**: drag over anything on screen and its text is on your clipboard. Read on your PC by the OCR in Windows.
+- **Month calendar**, daily **water goal** and **focus session** count, **keep screen on**, optional **volume by mouse wheel**, and three notch sizes.
+- **Prayer times** for about 70 cities outside Indonesia, with the calculation method used in each country.
+- **Dock**: a badge on the app that is playing with media controls in its window previews, recent files in the right-click menu, mouse wheel to switch an app's windows, and keyboard control for previews and folder stacks.
+- **App Library**: dark theme and Microsoft Store apps with their own logos.
+- **Fixed**: a dock that hides automatically came back only through the keyboard shortcut, not at the screen edge. Prayer reminders stay on time after sleep. The update check also finds pre-releases. Drop-downs in dark mode, Chrome profile shortcuts and several smaller problems.
+
 ## 0.3.0-beta - 2026-12-18
 Notch tools you can reach in one click, optional online features, and smoother motion.
 
